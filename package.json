@@ -1,0 +1,32 @@
+{
+  "name": "@wrsmith108/claude-skill-ci-doctor",
+  "version": "1.0.0",
+  "description": "Claude Code skill for diagnosing and fixing common CI/CD pipeline issues",
+  "keywords": [
+    "claude-code",
+    "claude-skill",
+    "ci-cd",
+    "github-actions",
+    "pipeline",
+    "developer-tools",
+    "devops"
+  ],
+  "author": "wrsmith108",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/wrsmith108/claude-skill-ci-doctor.git"
+  },
+  "main": "scripts/index.ts",
+  "scripts": {
+    "check": "npx tsx scripts/index.ts",
+    "check:json": "npx tsx scripts/index.ts --json"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.0.0",
+    "typescript": "^5.0.0"
+  }
+}
