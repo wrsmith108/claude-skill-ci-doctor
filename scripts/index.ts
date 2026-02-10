@@ -4,7 +4,7 @@
  * CI Doctor - Diagnose and fix common CI/CD pipeline issues
  *
  * Usage:
- *   npx tsx ~/.claude/skills/ci-doctor/scripts/index.ts [project-dir] [--json]
+ *   npx tsx scripts/index.ts [project-dir] [--json]
  *
  * Options:
  *   --json    Output results as JSON instead of markdown
@@ -23,7 +23,7 @@ function printHelp(): void {
 CI Doctor - Diagnose and fix common CI/CD pipeline issues
 
 USAGE:
-  npx tsx ~/.claude/skills/ci-doctor/scripts/index.ts [project-dir] [options]
+  npx tsx scripts/index.ts [project-dir] [options]
 
 OPTIONS:
   --json    Output results as JSON instead of markdown
@@ -31,13 +31,13 @@ OPTIONS:
 
 EXAMPLES:
   # Check current directory
-  npx tsx ~/.claude/skills/ci-doctor/scripts/index.ts
+  npx tsx scripts/index.ts
 
   # Check specific project
-  npx tsx ~/.claude/skills/ci-doctor/scripts/index.ts /path/to/project
+  npx tsx scripts/index.ts /path/to/project
 
   # Output as JSON
-  npx tsx ~/.claude/skills/ci-doctor/scripts/index.ts --json
+  npx tsx scripts/index.ts --json
 
 CHECKS PERFORMED:
   - Node.js version consistency across .nvmrc, package.json, Dockerfile, workflows

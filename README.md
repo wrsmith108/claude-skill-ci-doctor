@@ -14,7 +14,7 @@ git clone https://github.com/wrsmith108/claude-skill-ci-doctor.git ~/.claude/ski
 ### Standalone Usage
 
 ```bash
-npx tsx ~/.claude/skills/ci-doctor/scripts/index.ts [project-dir] [options]
+npx tsx scripts/index.ts [project-dir] [options]
 ```
 
 ## Trigger Phrases
