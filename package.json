@@ -1,6 +1,6 @@
 {
   "name": "@wrsmith108/claude-skill-ci-doctor",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Claude Code skill for diagnosing and fixing common CI/CD pipeline issues",
   "keywords": [
     "claude-code",

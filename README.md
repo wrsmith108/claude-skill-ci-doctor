@@ -90,6 +90,12 @@ npx tsx scripts/index.ts /path/to/project
 - TypeScript (tsx for execution)
 - Project must have .github/workflows/ directory
 
+## Changelog
+
+### 1.0.1 (2026-02-10)
+
+- **Fixed**: Replaced hardcoded `~/.claude/skills/` paths with relative paths for portability across different install locations
+
 ## License
 
 MIT
